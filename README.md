@@ -20,50 +20,53 @@ Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any 
 ## Steam
 
 > ✅ These run directly from the Steam app for macOS. No CrossOver, Whisky or other workarounds needed: just install and play.
+>
+> ⚠️ Games marked † currently show as Windows-only on their Steam store page, even though they're reported to run on this Mac.
 
 ### Action / Adventure
-- Mad Max
-- Batman: Arkham City
-- Sleeping Dogs – Definitive Edition
-- Control Ultimate Edition
-- Cyberpunk 2077
+- [Mad Max](https://store.steampowered.com/app/234140/) †
+- [Batman: Arkham City](https://store.steampowered.com/app/200260/) †
+- [Sleeping Dogs – Definitive Edition](https://store.steampowered.com/app/307690/)
+- [Control Ultimate Edition](https://store.steampowered.com/app/870780/)
+- [Cyberpunk 2077](https://store.steampowered.com/app/1091500/)
+- [RoboCop: Rogue City](https://store.steampowered.com/app/1681430/)
 
 ### Shooters
-- BioShock Remastered
-- BioShock 2 Remastered
-- Borderlands 2
-- Metro 2033 Redux
-- Metro: Last Light Redux
-- Metro Exodus
+- [BioShock Remastered](https://store.steampowered.com/app/409710/)
+- [BioShock 2 Remastered](https://store.steampowered.com/app/409720/)
+- [Borderlands 2](https://store.steampowered.com/app/49520/)
+- [Metro 2033 Redux](https://store.steampowered.com/app/286690/)
+- [Metro: Last Light Redux](https://store.steampowered.com/app/287390/)
+- [Metro Exodus](https://store.steampowered.com/app/412020/)
 
 ### Stealth / Immersive Sim
-- Deus Ex: Mankind Divided
-- Thief – Master Edition
-- Alien: Isolation – The Collection
+- [Deus Ex: Mankind Divided](https://store.steampowered.com/app/337000/)
+- [Thief – Master Edition](https://store.steampowered.com/app/239160/)
+- [Alien: Isolation – The Collection](https://store.steampowered.com/app/214490/)
 
 ### Tomb Raider
-- Tomb Raider
-- Rise of the Tomb Raider – 20 Year Celebration
-- Shadow of the Tomb Raider – Definitive Edition
+- [Tomb Raider](https://store.steampowered.com/app/203160/)
+- [Rise of the Tomb Raider – 20 Year Celebration](https://store.steampowered.com/app/391220/)
+- [Shadow of the Tomb Raider – Definitive Edition](https://store.steampowered.com/app/750920/)
 
 ### Story / Narrative
-- Life Is Strange
-- Life is Strange: Before the Storm – Deluxe Edition
-- Life is Strange 2
+- [Life Is Strange](https://store.steampowered.com/app/319630/)
+- [Life is Strange: Before the Storm – Deluxe Edition](https://store.steampowered.com/app/554620/)
+- [Life is Strange 2](https://store.steampowered.com/app/532210/)
 
 ### Strategy
-- Age of Empires II: Definitive Edition
-- Company of Heroes 2
-- Company of Heroes 2 – Master Collection
-- Warhammer 40,000: Dawn of War II – Anniversary Edition
-- Warhammer 40,000: Dawn of War III
-- XCOM 2
-- XCOM 2: War of the Chosen
-- XCOM 2 Collection
-- Sid Meier's Railroads!
+- [Age of Empires II: Definitive Edition](https://store.steampowered.com/app/813780/)
+- [Company of Heroes 2](https://store.steampowered.com/app/231430/)
+- [Company of Heroes 2 – Master Collection](https://store.steampowered.com/app/231430/)
+- [Warhammer 40,000: Dawn of War II – Anniversary Edition](https://store.steampowered.com/app/15620/)
+- [Warhammer 40,000: Dawn of War III](https://store.steampowered.com/app/285190/)
+- [XCOM 2](https://store.steampowered.com/app/268500/)
+- [XCOM 2: War of the Chosen](https://store.steampowered.com/app/593380/)
+- [XCOM 2 Collection](https://store.steampowered.com/app/268500/)
+- [Sid Meier's Railroads!](https://store.steampowered.com/app/7600/)
 
 ### Racing
-- GRID Legends: Deluxe Edition
+- [GRID Legends: Deluxe Edition](https://store.steampowered.com/app/1307710/) †
 
 ---
 
