@@ -1,4 +1,4 @@
-# Apple Silicon Games
+# Awesome Apple Silicon Games [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 Games that run on Apple Silicon Macs, sorted by source: Steam, native downloads, Mac App Store, Apple Arcade and more.
 
