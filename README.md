@@ -119,9 +119,34 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 ## Native / Direct Download
 
-Games downloaded straight from the developer's website.
+Games downloaded straight from the developer's website. Each link goes to the official download page.
 
-_None listed yet._
+### Online / MMO
+- [EVE Online](https://www.eveonline.com/download)
+- [Albion Online](https://albiononline.com/download)
+- [Old School RuneScape](https://oldschool.runescape.com/download) (via the Jagex Launcher)
+- [Path of Exile](https://www.pathofexile.com/download) (free account needed to download)
+- [League of Legends / Teamfight Tactics](https://www.leagueoflegends.com/en-us/download/) (via the Riot Client)
+- [Second Life](https://secondlife.com/support/downloads/)
+- [Roblox](https://www.roblox.com/download)
+
+### Blizzard (via [Battle.net](https://download.battle.net/en-us/desktop))
+- World of Warcraft
+- Hearthstone
+- StarCraft II
+- Diablo III
+- Heroes of the Storm
+- Warcraft III: Reforged
+
+### Sandbox
+- [Minecraft: Java & Bedrock Edition](https://www.minecraft.net/en-us/download)
+
+### Free & Open Source
+- [OpenTTD](https://www.openttd.org/downloads/openttd-releases/latest)
+- [0 A.D.](https://play0ad.com/download/mac/)
+- [Battle for Wesnoth](https://www.wesnoth.org/)
+- [SuperTuxKart](https://supertuxkart.net/Download)
+- [Luanti](https://www.luanti.org/downloads/) (formerly Minetest)
 
 ## Other Stores
 
