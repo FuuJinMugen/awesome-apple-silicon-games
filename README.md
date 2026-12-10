@@ -75,17 +75,14 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 - [Control Ultimate Edition](https://apps.apple.com/us/app/id6502953520)
 - [Death Stranding Director's Cut](https://apps.apple.com/us/app/id6449748961) (M1+, macOS 13.3+)
 - [Lies of P](https://apps.apple.com/us/app/id6459738231)
-- [Prince of Persia: The Lost Crown](https://apps.apple.com/us/app/id6504011865)
+- [Prince of Persia: The Lost Crown](https://apps.apple.com/us/app/id6498547840)
 
 ### Survival Horror
 - [Resident Evil 2](https://apps.apple.com/us/app/id1640632432)
 - [Resident Evil 3](https://apps.apple.com/us/app/id1640630077)
 - [Resident Evil 4](https://apps.apple.com/us/app/id6462360082)
 - [Resident Evil 7: Biohazard](https://apps.apple.com/us/app/id1640629241)
-- [Resident Evil Village](https://apps.apple.com/us/app/id6450980545)
-
-### Exploration
-- [No Man's Sky](https://apps.apple.com/us/app/id1615755735)
+- [Resident Evil Village](https://apps.apple.com/us/app/id1640627334)
 
 ### iPad Games on Mac
 
