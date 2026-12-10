@@ -71,7 +71,6 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 ### Action / Adventure
 - [Assassin's Creed Shadows](https://apps.apple.com/us/app/id6497794841) (Apple Silicon only, macOS 15+)
-- [Assassin's Creed Mirage](https://apps.apple.com/us/app/id6472704261)
 - [Cyberpunk 2077: Ultimate Edition](https://apps.apple.com/us/app/id6633429424)
 - [Control Ultimate Edition](https://apps.apple.com/us/app/id6502953520)
 - [Death Stranding Director's Cut](https://apps.apple.com/us/app/id6449748961) (M1+, macOS 13.3+)
