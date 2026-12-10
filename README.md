@@ -91,9 +91,21 @@ Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any 
 ### Exploration
 - No Man's Sky
 
+### iPad Games on Mac
+
+> These are iPad versions that run on Apple Silicon Macs. Search for them in the Mac App Store under "iPhone & iPad Apps".
+
+- [Bully: Anniversary Edition](https://apps.apple.com/us/app/id1148321705) ✅ tested on 8GB
+- [Grand Theft Auto: San Andreas](https://apps.apple.com/us/app/id763692274) (original mobile version)
+
 ## Apple Arcade
 
-_None listed yet._
+> Included with an Apple Arcade subscription. These are iPad versions that run on Apple Silicon Macs.
+
+### Grand Theft Auto: The Trilogy – Definitive Edition
+- [GTA III – Definitive](https://apps.apple.com/us/app/id6468843723)
+- [GTA: Vice City – Definitive](https://apps.apple.com/us/app/id6468845173)
+- [GTA: San Andreas – Definitive](https://apps.apple.com/us/app/id6468845068)
 
 ## Native / Direct Download
 
