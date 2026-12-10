@@ -72,23 +72,23 @@ Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any 
 > ⚠️ Not yet tested on 8GB. Several of these list 16GB as the minimum.
 
 ### Action / Adventure
-- Assassin's Creed Shadows (Apple Silicon only, macOS 15+)
-- Assassin's Creed Mirage
-- Cyberpunk 2077: Ultimate Edition
-- Control Ultimate Edition
-- Death Stranding Director's Cut (M1+, macOS 13.3+)
-- Lies of P
-- Prince of Persia: The Lost Crown
+- [Assassin's Creed Shadows](https://apps.apple.com/us/app/id6497794841) (Apple Silicon only, macOS 15+)
+- [Assassin's Creed Mirage](https://apps.apple.com/us/app/id6472704261)
+- [Cyberpunk 2077: Ultimate Edition](https://apps.apple.com/us/app/id6633429424)
+- [Control Ultimate Edition](https://apps.apple.com/us/app/id6502953520)
+- [Death Stranding Director's Cut](https://apps.apple.com/us/app/id6449748961) (M1+, macOS 13.3+)
+- [Lies of P](https://apps.apple.com/us/app/id6459738231)
+- [Prince of Persia: The Lost Crown](https://apps.apple.com/us/app/id6504011865)
 
 ### Survival Horror
-- Resident Evil 2
-- Resident Evil 3
-- Resident Evil 4
-- Resident Evil 7: Biohazard
-- Resident Evil Village
+- [Resident Evil 2](https://apps.apple.com/us/app/id1640632432)
+- [Resident Evil 3](https://apps.apple.com/us/app/id1640630077)
+- [Resident Evil 4](https://apps.apple.com/us/app/id6462360082)
+- [Resident Evil 7: Biohazard](https://apps.apple.com/us/app/id1640629241)
+- [Resident Evil Village](https://apps.apple.com/us/app/id6450980545)
 
 ### Exploration
-- No Man's Sky
+- [No Man's Sky](https://apps.apple.com/us/app/id1615755735)
 
 ### iPad Games on Mac
 
@@ -112,32 +112,32 @@ GOG, Epic Games Store, Battle.net, etc.
 > ⚠️ Not yet tested on 8GB. Listed by Epic as supporting macOS. Some older titles may run through Rosetta 2 rather than natively. The Epic Games Launcher itself has been Apple Silicon native since November 2025.
 
 #### Action / Shooter
-- Cyberpunk 2077
-- Borderlands 3
-- Dead Island 2
-- Metro Exodus
+- [Cyberpunk 2077](https://store.epicgames.com/en-US/p/cyberpunk-2077)
+- [Borderlands 3](https://store.epicgames.com/en-US/p/borderlands-3)
+- [Dead Island 2](https://store.epicgames.com/en-US/p/dead-island-2)
+- [Metro Exodus](https://store.epicgames.com/en-US/p/metro-exodus)
 
 #### Strategy / Simulation
-- Europa Universalis IV
-- HUMANKIND
-- Old World
-- Warhammer 40,000: Rogue Trader
-- Transport Fever 2
-- Transport Fever 3
-- Football Manager 27
-- RimWorld
-- Kerbal Space Program
-- Prison Architect
+- [Europa Universalis IV](https://store.epicgames.com/en-US/p/europa-universalis-iv)
+- [HUMANKIND](https://store.epicgames.com/en-US/p/humankind)
+- [Old World](https://store.epicgames.com/en-US/p/old-world)
+- [Warhammer 40,000: Rogue Trader](https://store.epicgames.com/en-US/p/warhammer-40000-rogue-trader)
+- [Transport Fever 2](https://store.epicgames.com/en-US/p/transport-fever-2)
+- [Transport Fever 3](https://store.epicgames.com/en-US/p/transport-fever-3-55b752)
+- [Football Manager 27](https://store.epicgames.com/en-US/p/football-manager-27-391032)
+- [RimWorld](https://store.epicgames.com/en-US/p/rimworld)
+- [Kerbal Space Program](https://store.epicgames.com/en-US/p/kerbal-space-program)
+- [Prison Architect](https://store.epicgames.com/en-US/p/prison-architect)
 
 #### RPG
-- Disco Elysium – The Final Cut
-- Darkest Dungeon II
+- [Disco Elysium – The Final Cut](https://store.epicgames.com/en-US/p/disco-elysium)
+- [Darkest Dungeon II](https://store.epicgames.com/en-US/p/darkest-dungeon-2)
 
 #### Survival / Horror
-- Subnautica
-- Subnautica: Below Zero
-- The Long Dark
-- SOMA
+- [Subnautica](https://store.epicgames.com/en-US/p/subnautica)
+- [Subnautica: Below Zero](https://store.epicgames.com/en-US/p/subnautica-below-zero)
+- [The Long Dark](https://store.epicgames.com/en-US/p/the-long-dark)
+- [SOMA](https://store.epicgames.com/en-US/p/soma)
 
 ## Windows Games via Translation
 
