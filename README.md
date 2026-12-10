@@ -18,7 +18,7 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 > ✅ These run directly from the Steam app for macOS. No CrossOver, Whisky or other workarounds needed: just install and play.
 >
-> ⚠️ Games marked † show as Windows-only on their Steam store page. Mad Max and Batman: Arkham City still run on Apple Silicon Macs. GRID Legends hasn't been confirmed.
+> ⚠️ Games marked † show as Windows-only on their Steam store page. Mad Max and Batman: Arkham City still run on Apple Silicon Macs. GRID Legends' Mac version is sold by Feral Interactive.
 
 ### Action / Adventure
 - [Mad Max](https://store.steampowered.com/app/234140/) †
@@ -60,8 +60,23 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 - [XCOM 2: War of the Chosen](https://store.steampowered.com/app/593380/)
 - [Sid Meier's Railroads!](https://store.steampowered.com/app/7600/)
 
+### Total War
+- [Total War: WARHAMMER](https://store.steampowered.com/app/364360/)
+- [Total War: WARHAMMER II](https://store.steampowered.com/app/594570/)
+- [Total War: WARHAMMER III](https://store.steampowered.com/app/1142710/)
+- [Total War: THREE KINGDOMS](https://store.steampowered.com/app/779340/)
+- [Total War: PHARAOH](https://store.steampowered.com/app/1937780/)
+- [Total War: ROME II – Emperor Edition](https://store.steampowered.com/app/214950/)
+- [Total War: ROME REMASTERED](https://store.steampowered.com/app/885970/)
+- [Total War: ATTILA](https://store.steampowered.com/app/325610/)
+- [Total War: MEDIEVAL II – Definitive Edition](https://store.steampowered.com/app/4700/)
+- [Total War: NAPOLEON – Definitive Edition](https://store.steampowered.com/app/34030/)
+- [Total War: EMPIRE – Definitive Edition](https://store.steampowered.com/app/10500/)
+- [A Total War Saga: TROY](https://store.steampowered.com/app/1099410/)
+- [A Total War Saga: THRONES OF BRITANNIA](https://store.steampowered.com/app/712100/)
+
 ### Racing
-- [GRID Legends: Deluxe Edition](https://store.steampowered.com/app/1307710/) †
+- [GRID Legends: Deluxe Edition](https://store.steampowered.com/app/1307710/) † (Mac version sold by [Feral Interactive](https://www.feralinteractive.com/en/games/gridlegends/mac/))
 
 ---
 
