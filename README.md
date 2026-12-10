@@ -67,7 +67,26 @@ Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any 
 
 ## Mac App Store
 
-_None listed yet._
+> ⚠️ Not yet tested on 8GB. Several of these list 16GB as the minimum.
+
+### Action / Adventure
+- Assassin's Creed Shadows (Apple Silicon only, macOS 15+)
+- Assassin's Creed Mirage
+- Cyberpunk 2077: Ultimate Edition
+- Control Ultimate Edition
+- Death Stranding Director's Cut (M1+, macOS 13.3+)
+- Lies of P
+- Prince of Persia: The Lost Crown
+
+### Survival Horror
+- Resident Evil 2
+- Resident Evil 3
+- Resident Evil 4
+- Resident Evil 7: Biohazard
+- Resident Evil Village
+
+### Exploration
+- No Man's Sky
 
 ## Apple Arcade
 
