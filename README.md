@@ -18,7 +18,7 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 > ✅ These run directly from the Steam app for macOS. No CrossOver, Whisky or other workarounds needed: just install and play.
 >
-> ⚠️ Games marked † currently show as Windows-only on their Steam store page, even though they're reported to run on this Mac.
+> ⚠️ Games marked † currently show as Windows-only on their Steam store page, even though they're reported to run on Apple Silicon Macs.
 
 ### Action / Adventure
 - [Mad Max](https://store.steampowered.com/app/234140/) †
@@ -67,7 +67,7 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 ## Mac App Store
 
-> ⚠️ Not yet tested on 8GB. Several of these list 16GB as the minimum.
+> ⚠️ Several of these list 16GB of RAM as the minimum.
 
 ### Action / Adventure
 - [Assassin's Creed Shadows](https://apps.apple.com/us/app/id6497794841) (Apple Silicon only, macOS 15+)
@@ -92,7 +92,7 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 > These are iPad versions that run on Apple Silicon Macs. Search for them in the Mac App Store under "iPhone & iPad Apps".
 
-- [Bully: Anniversary Edition](https://apps.apple.com/us/app/id1148321705) ✅ tested on 8GB
+- [Bully: Anniversary Edition](https://apps.apple.com/us/app/id1148321705)
 - [Grand Theft Auto: San Andreas](https://apps.apple.com/us/app/id763692274) (original mobile version)
 
 ## Native / Direct Download
@@ -107,7 +107,7 @@ GOG, Epic Games Store, Battle.net, etc.
 
 ### Epic Games Store
 
-> ⚠️ Not yet tested on 8GB. Listed by Epic as supporting macOS. Some older titles may run through Rosetta 2 rather than natively. The Epic Games Launcher itself has been Apple Silicon native since November 2025.
+> ⚠️ Listed by Epic as supporting macOS. Some older titles may run through Rosetta 2 rather than natively. The Epic Games Launcher itself has been Apple Silicon native since November 2025.
 
 #### Action / Shooter
 - [Cyberpunk 2077](https://store.epicgames.com/en-US/p/cyberpunk-2077)
