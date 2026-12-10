@@ -2,8 +2,6 @@
 
 Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Epic Games Store, native downloads and more.
 
-Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any M-series Mac.
-
 ## Contents
 
 - [Steam](#steam)
