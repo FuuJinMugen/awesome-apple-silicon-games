@@ -16,7 +16,9 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 ## Steam
 
-> ✅ These run directly from the Steam app for macOS. No CrossOver, Whisky or other workarounds needed: just install and play.
+> ✅ These are the official macOS versions, installed straight from the Steam app for macOS. No CrossOver, Whisky or other Windows workarounds are needed.
+>
+> 🔄 **Steam + Rosetta 2:** Many of these are older Intel Mac builds. They run on Apple Silicon through **Rosetta 2**, Apple's built-in translation layer. macOS installs it automatically the first time you need it. Newer ports such as Cyberpunk 2077 are built natively for Apple Silicon.
 >
 > ⚠️ Games marked † show as Windows-only on their Steam store page. Mad Max and Batman: Arkham City still run on Apple Silicon Macs. GRID Legends' Mac version is sold by Feral Interactive.
 
