@@ -19,6 +19,8 @@ Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any 
 
 ## Steam
 
+> ✅ These run directly from the Steam app for macOS. No CrossOver, Whisky or other workarounds needed: just install and play.
+
 ### Action / Adventure
 - Mad Max
 - Batman: Arkham City
