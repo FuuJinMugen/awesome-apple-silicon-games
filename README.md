@@ -107,6 +107,56 @@ Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any 
 - [GTA: Vice City – Definitive](https://apps.apple.com/us/app/id6468845173)
 - [GTA: San Andreas – Definitive](https://apps.apple.com/us/app/id6468845068)
 
+### Big Names / Console Ports
+- [Balatro+](https://apps.apple.com/us/app/id6502451661)
+- [Cult of the Lamb](https://apps.apple.com/us/app/id1639580858)
+- [Dredge](https://apps.apple.com/us/app/id6753196416)
+- [Return to Monkey Island](https://apps.apple.com/us/app/id6476317779)
+- [Prince of Persia: The Lost Crown](https://apps.apple.com/us/app/id6762112587)
+- [Disney Dreamlight Valley](https://apps.apple.com/us/app/id6456945575)
+- [Hello Kitty Island Adventure](https://apps.apple.com/us/app/id1553505132)
+- [Limbo](https://apps.apple.com/us/app/id1618201675)
+- [PowerWash Simulator](https://apps.apple.com/us/app/id6477445344)
+- [NARUTO: Ultimate Ninja Storm](https://apps.apple.com/us/app/id6745006459)
+- [Katamari Damacy Rolling LIVE](https://apps.apple.com/us/app/id6449352814)
+
+### Sports
+- [NBA 2K27 Arcade Edition](https://apps.apple.com/us/app/id6760640090)
+- [Madden NFL 27 Arcade Edition](https://apps.apple.com/us/app/id6755553408)
+- [Football Manager 27 Touch](https://apps.apple.com/us/app/id1626267810)
+- [PGA Tour Pro Golf](https://apps.apple.com/us/app/id6545262709)
+
+### Strategy / Puzzle
+- [Mini Metro](https://apps.apple.com/us/app/id1550663539)
+- [Mini Motorways](https://apps.apple.com/us/app/id1456188526)
+- [Bloons TD 6](https://apps.apple.com/us/app/id1584423325)
+- [Kingdom Rush Frontiers](https://apps.apple.com/us/app/id1579364157)
+- [Kingdom Rush Vengeance](https://apps.apple.com/us/app/id1610130712)
+- [Kingdom Rush 5: Alliance](https://apps.apple.com/us/app/id6741771054)
+- [CATAN](https://apps.apple.com/us/app/id6753164530)
+- [Plants vs. Zombies Replanted](https://apps.apple.com/us/app/id6755840709)
+- [RollerCoaster Tycoon Classic](https://apps.apple.com/us/app/id6702028686)
+- [Pocket City 2](https://apps.apple.com/us/app/id6748041195)
+- [LEGO Builder's Journey](https://apps.apple.com/us/app/id1466965366)
+- [Hidden Folks](https://apps.apple.com/us/app/id1584550483)
+
+### Racing / Action
+- [Asphalt 8: Airborne+](https://apps.apple.com/us/app/id1563005359)
+- [Sonic Dream Team](https://apps.apple.com/us/app/id1609094795)
+- [Temple Run](https://apps.apple.com/us/app/id1633285841)
+- [Temple Run: Legends](https://apps.apple.com/us/app/id1670483159)
+- [Worms Across Worlds](https://apps.apple.com/us/app/id6475792950)
+- [Crossy Road Rush](https://apps.apple.com/us/app/id6742085939)
+
+### Casual / Cozy
+- [Alto's Adventure](https://apps.apple.com/us/app/id1576663233)
+- [Alto's Odyssey](https://apps.apple.com/us/app/id1538650027)
+- [Sneaky Sasquatch](https://apps.apple.com/us/app/id1465346522)
+- [Wylde Flowers](https://apps.apple.com/us/app/id1458605549)
+- [What the Golf?](https://apps.apple.com/us/app/id1474771319)
+- [Angry Birds Reloaded](https://apps.apple.com/us/app/id1539172625)
+- [Cozy Caravan](https://apps.apple.com/us/app/id6740474743)
+
 ## Native / Direct Download
 
 Games downloaded straight from the developer's website.
