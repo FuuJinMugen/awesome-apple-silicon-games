@@ -104,7 +104,37 @@ _None listed yet._
 
 GOG, Epic Games Store, Battle.net, etc.
 
-_None listed yet._
+### Epic Games Store
+
+> ⚠️ Not yet tested on 8GB. Listed by Epic as supporting macOS. Some older titles may run through Rosetta 2 rather than natively. The Epic Games Launcher itself has been Apple Silicon native since November 2025.
+
+#### Action / Shooter
+- Cyberpunk 2077
+- Borderlands 3
+- Dead Island 2
+- Metro Exodus
+
+#### Strategy / Simulation
+- Europa Universalis IV
+- HUMANKIND
+- Old World
+- Warhammer 40,000: Rogue Trader
+- Transport Fever 2
+- Transport Fever 3
+- Football Manager 27
+- RimWorld
+- Kerbal Space Program
+- Prison Architect
+
+#### RPG
+- Disco Elysium – The Final Cut
+- Darkest Dungeon II
+
+#### Survival / Horror
+- Subnautica
+- Subnautica: Below Zero
+- The Long Dark
+- SOMA
 
 ## Windows Games via Translation
 
