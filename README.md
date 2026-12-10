@@ -18,7 +18,7 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 > ✅ These run directly from the Steam app for macOS. No CrossOver, Whisky or other workarounds needed: just install and play.
 >
-> ⚠️ Games marked † currently show as Windows-only on their Steam store page, even though they're reported to run on Apple Silicon Macs.
+> ⚠️ Games marked † show as Windows-only on their Steam store page. Mad Max and Batman: Arkham City still run on Apple Silicon Macs. GRID Legends hasn't been confirmed.
 
 ### Action / Adventure
 - [Mad Max](https://store.steampowered.com/app/234140/) †
