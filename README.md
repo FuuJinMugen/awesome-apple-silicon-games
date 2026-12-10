@@ -56,13 +56,11 @@ Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any 
 
 ### Strategy
 - [Age of Empires II: Definitive Edition](https://store.steampowered.com/app/813780/)
-- [Company of Heroes 2](https://store.steampowered.com/app/231430/)
-- [Company of Heroes 2 – Master Collection](https://store.steampowered.com/app/231430/)
+- [Company of Heroes 2](https://store.steampowered.com/app/231430/) (also sold as the Master Collection)
 - [Warhammer 40,000: Dawn of War II – Anniversary Edition](https://store.steampowered.com/app/15620/)
 - [Warhammer 40,000: Dawn of War III](https://store.steampowered.com/app/285190/)
-- [XCOM 2](https://store.steampowered.com/app/268500/)
+- [XCOM 2](https://store.steampowered.com/app/268500/) (also sold as the XCOM 2 Collection)
 - [XCOM 2: War of the Chosen](https://store.steampowered.com/app/593380/)
-- [XCOM 2 Collection](https://store.steampowered.com/app/268500/)
 - [Sid Meier's Railroads!](https://store.steampowered.com/app/7600/)
 
 ### Racing
