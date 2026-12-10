@@ -107,6 +107,15 @@ Games that run on Apple Silicon Macs, sorted by source: Steam, Mac App Store, Ep
 
 - [Bully: Anniversary Edition](https://apps.apple.com/us/app/id1148321705)
 - [Grand Theft Auto: San Andreas](https://apps.apple.com/us/app/id763692274) (original mobile version)
+- [GTA: Liberty City Stories](https://apps.apple.com/us/app/id1061802598)
+- [GTA: Chinatown Wars](https://apps.apple.com/us/app/id344186162)
+- [Max Payne Mobile](https://apps.apple.com/us/app/id512142109)
+- [Wuthering Waves](https://apps.apple.com/us/app/id6475033368) (free to play)
+- [Sky: Children of the Light](https://apps.apple.com/us/app/id1462117269) (free to play)
+- [Playdead's INSIDE](https://apps.apple.com/us/app/id1201642309)
+- [DREDGE](https://apps.apple.com/us/app/id6526463862)
+- [Among Us!](https://apps.apple.com/us/app/id1351168404)
+- [Monument Valley](https://apps.apple.com/us/app/id728293409)
 
 ## Native / Direct Download
 
