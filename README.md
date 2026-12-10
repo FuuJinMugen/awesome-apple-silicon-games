@@ -100,7 +100,7 @@ Tested on a base **MacBook Air with 8GB RAM**. If it runs there, it runs on any 
 
 ## Apple Arcade
 
-> Included with an Apple Arcade subscription. These are iPad versions that run on Apple Silicon Macs.
+> Included with an Apple Arcade subscription. All listed games are available on Mac. Some, like the GTA Trilogy, are iPad versions that run on Apple Silicon.
 
 ### Grand Theft Auto: The Trilogy – Definitive Edition
 - [GTA III – Definitive](https://apps.apple.com/us/app/id6468843723)
